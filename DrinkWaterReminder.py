@@ -12,16 +12,3 @@ while True:
 
     time.sleep(10)
     
-
-'''
-os.system() runs a Terminal command from Python.
-afplay is a macOS command used to play audio files.
-/System/Library/Sounds/Glass.aiff is the path to a built-in macOS sound.
-
-
-
-osascript lets Python run AppleScript commands.
-display alert creates a popup alert window.
-"💧 Water Reminder" is the alert title.
-"Please drink some water!" is the message shown.
-'''
