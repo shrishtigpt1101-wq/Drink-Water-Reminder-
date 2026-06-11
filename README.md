@@ -46,7 +46,3 @@ The script will:
 
 - This script is intended for macOS only.
 - The built-in sound path used is `/System/Library/Sounds/Glass.aiff`.
-
-## License
-
-No license is specified. Use and modify this script for personal projects.
